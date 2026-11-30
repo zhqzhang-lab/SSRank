@@ -1,0 +1,51 @@
+{
+  "arguments": {
+    "dataset": "/mnt/data4t/SS/expanded_noS/processed_train_expanded_benchmark70_noS",
+    "run_dir": "/mnt/data4t/SS/expanded_noS/RUN/expanded_full_rebuild_noS_lowmem_20261118_223144_469173",
+    "device": "cuda:0",
+    "epochs": 50,
+    "workers": 2,
+    "cpu_threads": 4,
+    "batch_groups": 256,
+    "eval_batch_pairs": 1024,
+    "hidden": 64,
+    "layers": 2,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "negative_ratio": 5,
+    "bce_weight": 0.25,
+    "rank_margin": 0.0,
+    "seed": 42,
+    "full_eval_every": 5,
+    "monitor_proteins": 64,
+    "patience": 10,
+    "log_every": 50,
+    "no_amp": false,
+    "mmap": false,
+    "cache_dir": null,
+    "no_angles": false,
+    "no_save_scores": false,
+    "resume": null,
+    "smoke": false
+  },
+  "model": {
+    "hidden": 64,
+    "layers": 2,
+    "angle_width": 8,
+    "dropout": 0.1,
+    "use_angles": true,
+    "architecture": "two_branch_v1"
+  },
+  "dataset": "/mnt/data4t/SS/expanded_noS/processed_train_expanded_benchmark70_noS",
+  "split_sha256": {
+    "train": "ea23bed149095524da1e1f0f1a3997cf9663bd6cb7cf9dca8b7981c9ba60db2b",
+    "development": "ed5f71db2c1f28f4d81585e56e9e3921cf8ec9b869762867b175c03aba8a4861"
+  },
+  "train_proteins": 17699,
+  "development_proteins": 2012,
+  "train_positive_pairs": 103205,
+  "development_candidates": 6030195,
+  "monitor_candidates": 220625,
+  "smoke_diagnostic": false,
+  "selection_rule": "best_model uses full fixed development MAP, Recall@20 breaks ties. Smoke results use smoke_best_model; monitor-only results use best_monitor_model."
+}
