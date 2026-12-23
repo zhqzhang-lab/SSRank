@@ -1,4 +1,4 @@
-# DiSRank: Two-Branch Disulfide Bond Predictor
+# SSRank: Two-Branch Disulfide Bond Predictor
 
 Identity-free two-branch geometry ranker for protein disulfide bond prediction from backbone structure:
 - **Branch 1 (Local Atom + Line Graph)**: rotation/translation-invariant 5-atom-per-residue graph (`N, CA, C, O` + backbone-reconstructed idealized `CB`) with 2-layer `GeometryLayer` and angular line-graph message passing.
